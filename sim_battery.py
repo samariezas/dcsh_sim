@@ -8,12 +8,12 @@ from matplotlib.lines import Line2D
 # ---------- inputs ----------
 HERE = Path(__file__).parent
 OUT = HERE / "report" / "simulations" / "component"
-PANEL_AREA = 50.0   # m2
-PANEL_EFFICIENCY = 0.20 #idfk
-DAILY_LOAD = 10.0   # kWh per day, yearly average
-CAPACITY = 20.0     # kWh
+PANEL_AREA = 300.0   # m2
+PANEL_EFFICIENCY = 0.22 #idfk
+DAILY_LOAD = 12*10.0   # kWh per day, yearly average
+CAPACITY = 40.0     # kWh
 POWER = 5.0         # kW, charge and discharge
-EFFICIENCY = 0.83   # both charge and discarge, NOT round trip
+EFFICIENCY = 0.86   # both charge and discarge, NOT round trip
 TAX = 0.10          # EUR/kWh added when buying
 SEASONS = {12: "winter", 1: "winter", 2: "winter", 6: "summer", 7: "summer", 8: "summer"}
 WEATHER = ["bad", "average", "good"]
